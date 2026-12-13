@@ -1,0 +1,10 @@
+FROM python:3.8-slim 
+
+# Set the working directory in the image
+WORKDIR /app
+
+# Copy the current directory contents at /app in the Image --> { source / destination }
+COPY . /app
+
+# Run Application : Only run when container is initiated 
+CMD ["python","app.py"]
